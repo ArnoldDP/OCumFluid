@@ -171,7 +171,7 @@ namespace Menu
 			ImGui::SliderFloat("Depth test slack", &s.depthBias, 0.0f, 5.0f, "%.1f u");
 			ImGui::SliderFloat("Film depth slack", &s.filmDepthSlack, 0.0f, 8.0f, "%.1f u");
 			Tooltip("Extra slack for fluid lying on skin or surfaces, which sits at the surface's own depth and would otherwise flicker against it. Too high and it shows through thin things in front (fingers, hair).");
-			ImGui::SliderFloat("Drawn size", &s.renderRadiusScale, 0.5f, 4.0f, "%.2fx");
+			ImGui::SliderFloat("Drawn size", &s.renderRadiusScale, 0.1f, 4.0f, "%.2fx", ImGuiSliderFlags_Logarithmic);
 			Tooltip("Spheres drawn larger than the simulated particles merge into a continuous surface.");
 			if (ImGui::CollapsingHeader("Surface", ImGuiTreeNodeFlags_DefaultOpen)) {
 				ImGui::SliderFloat("Smoothing", &s.smoothing, 0.0f, 6.0f, "%.1f u");
