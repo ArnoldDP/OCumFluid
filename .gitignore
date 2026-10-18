@@ -1,0 +1,6 @@
+build/
+.vs/
+out/
+
+# reference copy of OCum Ascended (not ours, not needed to build)
+external/OCum-Ascended/
