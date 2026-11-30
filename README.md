@@ -1,2 +1,2 @@
-## Lets just get this part out of the way.
+## this is sooooooo fuckin sloppy bro
 # shitty particle fluid sim cuz i wanted better cum
